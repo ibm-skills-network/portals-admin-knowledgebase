@@ -36,7 +36,9 @@
     "image-size": "npm:image-size-next@^2.1.1",
     "**/@docusaurus/core/tinypool": "^2.1.2",
     "**/express/qs": "^6.16.0",
-    "**/sockjs/websocket-driver": "^0.8.3"
+    "**/sockjs/websocket-driver": "^0.8.3",
+    "**/@docusaurus/core/open": "^11.0.0",
+    "**/webpack-dev-server/open": "^11.0.0"
   },
   "browserslist": {
     "production": [
@@ -51,6 +53,6 @@
     ]
   },
   "engines": {
-    "node": ">=20.0"
+    "node": ">=20.19"
   }
 }
